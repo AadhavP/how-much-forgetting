@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the code or benchmark."
+title: "How Much Forgetting Is Necessary?"
+type: software
+version: 0.1.0
+authors:
+  - name: "AadhavP and contributors"
+repository-code: "https://github.com/AadhavP/how-much-forgetting"
+license: MIT

@@ -1,0 +1,25 @@
+# Generated artifacts and local inputs
+/cache/
+/runs/
+*.safetensors
+*.npz
+*.npy
+*.pt
+*.parquet
+*.partial
+*.zip
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

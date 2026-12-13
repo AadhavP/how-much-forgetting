@@ -1,0 +1,11 @@
+# Observed on Windows, Python 3.12.10, CPU. Direct packages only.
+numpy==2.0.1
+scipy==1.16.3
+threadpoolctl==3.6.0
+torch==2.12.1
+safetensors==0.7.0
+transformers==4.57.6
+tokenizers==0.22.2
+matplotlib==3.10.9
+requests==2.34.2
+pyarrow==24.0.0

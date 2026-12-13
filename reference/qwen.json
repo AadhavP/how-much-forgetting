@@ -1,0 +1,522 @@
+[
+  {
+    "domain": 0,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 54,
+    "outcomes": {
+      "specialist": {
+        "retained": 3,
+        "new": 52,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 9,
+        "new": 53,
+        "lost": 0,
+        "gained": 1,
+        "healed": 6,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 28,
+        "new": 48,
+        "lost": 4,
+        "gained": 0,
+        "healed": 25,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 40,
+        "new": 44,
+        "lost": 8,
+        "gained": 0,
+        "healed": 37,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        1.0476674950171319,
+        1.047667699778595
+      ],
+      "choices": [
+        0.17766584657293705,
+        0.1776665757486755
+      ]
+    }
+  },
+  {
+    "domain": 1,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 51,
+    "outcomes": {
+      "specialist": {
+        "retained": 0,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 5,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 5,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 22,
+        "new": 61,
+        "lost": 2,
+        "gained": 0,
+        "healed": 22,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 35,
+        "new": 60,
+        "lost": 3,
+        "gained": 0,
+        "healed": 35,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        1.373388615762336,
+        1.3733888730236428
+      ],
+      "choices": [
+        0.21120288298002676,
+        0.21120309338062335
+      ]
+    }
+  },
+  {
+    "domain": 2,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 64,
+    "outcomes": {
+      "specialist": {
+        "retained": 9,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 21,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 12,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 37,
+        "new": 60,
+        "lost": 3,
+        "gained": 0,
+        "healed": 28,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 49,
+        "new": 61,
+        "lost": 2,
+        "gained": 0,
+        "healed": 40,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.9924735123531815,
+        0.9924737648586351
+      ],
+      "choices": [
+        0.23845597496390813,
+        0.2384562149929945
+      ]
+    }
+  },
+  {
+    "domain": 3,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 62,
+    "outcomes": {
+      "specialist": {
+        "retained": 0,
+        "new": 62,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 7,
+        "new": 62,
+        "lost": 0,
+        "gained": 0,
+        "healed": 7,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 19,
+        "new": 63,
+        "lost": 0,
+        "gained": 1,
+        "healed": 19,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 44,
+        "new": 53,
+        "lost": 10,
+        "gained": 1,
+        "healed": 44,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.7516926702874294,
+        0.7516928983992036
+      ],
+      "choices": [
+        0.2406801950630161,
+        0.2406804770729751
+      ]
+    }
+  },
+  {
+    "domain": 4,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 63,
+    "outcomes": {
+      "specialist": {
+        "retained": 6,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 15,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 10,
+        "broken": 1
+      },
+      "choices": {
+        "retained": 40,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 37,
+        "broken": 3
+      },
+      "joint": {
+        "retained": 63,
+        "new": 61,
+        "lost": 3,
+        "gained": 1,
+        "healed": 57,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.9092886556967583,
+        0.9092888859531527
+      ],
+      "choices": [
+        0.20192762707631554,
+        0.20192783549276214
+      ]
+    }
+  },
+  {
+    "domain": 5,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 61,
+    "outcomes": {
+      "specialist": {
+        "retained": 28,
+        "new": 55,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 30,
+        "new": 55,
+        "lost": 0,
+        "gained": 0,
+        "healed": 2,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 41,
+        "new": 58,
+        "lost": 0,
+        "gained": 3,
+        "healed": 13,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 57,
+        "new": 53,
+        "lost": 2,
+        "gained": 0,
+        "healed": 29,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.9746726865900615,
+        0.9746728250843391
+      ],
+      "choices": [
+        0.21155269290799314,
+        0.21155285228216797
+      ]
+    }
+  },
+  {
+    "domain": 6,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 63,
+    "outcomes": {
+      "specialist": {
+        "retained": 17,
+        "new": 62,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 25,
+        "new": 61,
+        "lost": 1,
+        "gained": 0,
+        "healed": 8,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 46,
+        "new": 59,
+        "lost": 3,
+        "gained": 0,
+        "healed": 29,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 63,
+        "new": 61,
+        "lost": 1,
+        "gained": 0,
+        "healed": 46,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.6351644829603899,
+        0.635164678195272
+      ],
+      "choices": [
+        0.18968215811573452,
+        0.18968234089227734
+      ]
+    }
+  },
+  {
+    "domain": 7,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 57,
+    "outcomes": {
+      "specialist": {
+        "retained": 8,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 18,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 10,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 31,
+        "new": 63,
+        "lost": 0,
+        "gained": 0,
+        "healed": 23,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 56,
+        "new": 61,
+        "lost": 2,
+        "gained": 0,
+        "healed": 48,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        0.47205931921803984,
+        0.47205954507004017
+      ],
+      "choices": [
+        0.08201507197971578,
+        0.08201527851803792
+      ]
+    }
+  },
+  {
+    "domain": 8,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 62,
+    "outcomes": {
+      "specialist": {
+        "retained": 1,
+        "new": 64,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 13,
+        "new": 64,
+        "lost": 0,
+        "gained": 0,
+        "healed": 12,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 29,
+        "new": 60,
+        "lost": 4,
+        "gained": 0,
+        "healed": 28,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 51,
+        "new": 59,
+        "lost": 5,
+        "gained": 0,
+        "healed": 50,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        1.1534315889697304,
+        1.1534318459949846
+      ],
+      "choices": [
+        0.21944781448614778,
+        0.21944832305451945
+      ]
+    }
+  },
+  {
+    "domain": 9,
+    "validation_calls": [
+      8,
+      8
+    ],
+    "old_successes": 56,
+    "outcomes": {
+      "specialist": {
+        "retained": 6,
+        "new": 57,
+        "lost": 0,
+        "gained": 0,
+        "healed": 0,
+        "broken": 0
+      },
+      "states": {
+        "retained": 17,
+        "new": 58,
+        "lost": 0,
+        "gained": 1,
+        "healed": 11,
+        "broken": 0
+      },
+      "choices": {
+        "retained": 33,
+        "new": 52,
+        "lost": 10,
+        "gained": 5,
+        "healed": 27,
+        "broken": 0
+      },
+      "joint": {
+        "retained": 37,
+        "new": 55,
+        "lost": 3,
+        "gained": 1,
+        "healed": 31,
+        "broken": 0
+      }
+    },
+    "norm_bounds": {
+      "states": [
+        1.1854162097840417,
+        1.1854164467494348
+      ],
+      "choices": [
+        0.30212745590768675,
+        0.3021277873848482
+      ]
+    }
+  }
+]

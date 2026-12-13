@@ -1,0 +1,258 @@
+{
+  "original_norm": 35.34358902813022,
+  "states": {
+    "0": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 0.6901693687379983,
+      "upper": 0.6901809899572348,
+      "relative_cost": 0.01952775620517528,
+      "witness": "32335cf1c2fef4577cbcd93b5c108a817b275e0713f79f606a1dffa9eeea45f0"
+    },
+    "96": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 3.3903686016232246,
+      "upper": 3.39037216279556,
+      "relative_cost": 0.0959260860603924,
+      "witness": "c86571eacfe0d9ea9f9f71cbea38558a339c6570d632e4f73a29e055571ab79f"
+    },
+    "192": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 5.456442000850807,
+      "upper": 5.456445501563776,
+      "relative_cost": 0.15438289238879932,
+      "witness": "5d078b81d761c29b3512ae012e1068d9f8c12e303d4aa5b2077334d356a12f07"
+    },
+    "384": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 8.648880446085153,
+      "upper": 8.648883904691342,
+      "relative_cost": 0.24470870510087792,
+      "witness": "a2a31bd8e50fa23ae0914bed1c0356927c91379a9225296c08b0949ca91554c4"
+    },
+    "576": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 12.057793166882515,
+      "upper": 12.057796642282502,
+      "relative_cost": 0.34115937214767905,
+      "witness": "6313b153b4e2381962d72250120453fc776097563d98abec76186fc2f378bd4c"
+    },
+    "768": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 16.701412432519803,
+      "upper": 16.701415747997096,
+      "relative_cost": 0.47254441915065043,
+      "witness": "2544d647e0bdc583b559e57df4bfd8fab4242f944fc096d451a98f50334b70a3"
+    },
+    "1024": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 25.052106229972388,
+      "upper": 25.05210977177255,
+      "relative_cost": 0.7088162368522731,
+      "witness": "5e792f3f76623a0f6ff9dc5ec8cf2a1c23876f6532b103347ec9139ef67a8faa"
+    },
+    "1280": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 40.38089468368598,
+      "upper": 40.381217980230325,
+      "relative_cost": 1.1425330333060013,
+      "witness": "a92c79a36cbe0203c751855351d1db7eafa7e9c820850755fee046be53cca43b"
+    },
+    "1371": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 55.918518568142616,
+      "upper": 55.9185213191431,
+      "relative_cost": 1.5821404349919628,
+      "witness": "f373d8ceff598de88af44a7fb77cba8fe35f92ef48bb81d2b56b9aa8e018d33f"
+    },
+    "1408": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 64.27236536063069,
+      "upper": 64.27269352152724,
+      "relative_cost": 1.818510663146636,
+      "witness": "d6bc28aa58745242324485104631d14568803ceace6f239f0864fd742994d8fa"
+    },
+    "1472": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 99.06260518731797,
+      "upper": 99.06293230228904,
+      "relative_cost": 2.8028543514198327,
+      "witness": "4c0f8a99cf1db107f895e11f06615e85b10a83acf48dd44b7ed9dbf9e939db60"
+    },
+    "1504": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 173.27562302758432,
+      "upper": 173.27603071754436,
+      "relative_cost": 4.902615594008654,
+      "witness": "8215abccb810451b26096c7f0aef18400687e3a5f5a1b960386e41f28bad680e"
+    },
+    "1520": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 260.2002939254007,
+      "upper": 260.200840161257,
+      "relative_cost": 7.362037849471408,
+      "witness": "ba8b45537697e511b694ea9b15f8253fc213b7d3ad8ef590f0a0800307d8a4d8"
+    },
+    "1521": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 281.4007797581629,
+      "upper": 281.40132062013504,
+      "relative_cost": 7.9618773406448815,
+      "witness": "cdb0a0b6dc0f4ac5da9ff6ea4fed170fd2e8981664158aa8fcdda1f8f9d50bc8"
+    },
+    "1522": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 302.33583374192267,
+      "upper": 302.33650715946686,
+      "relative_cost": 8.554210692039087,
+      "witness": "29e97df0c8ed7178311b9cc09ddb549e8743a2d3f6d2f2134083e7af4b421c44"
+    },
+    "1523": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 310.9442560850245,
+      "upper": 310.94514278328273,
+      "relative_cost": 8.797780625385816,
+      "witness": "5d4a367b57f61826b2bda9065135b6093c2bedb04c0e6622454db8a87e8a4db3"
+    },
+    "1524": {
+      "status": "feasible",
+      "old_retained": 165,
+      "protected_changes": 0,
+      "lower": 383.92583274340274,
+      "upper": 383.9281935831011,
+      "relative_cost": 10.862739301250077,
+      "witness": "66fcb20499cc730f2b6da114e8138e6930aed39215eafc96a7c0c1dfb79ea75c"
+    },
+    "1525": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 1.0668707231273205e-13,
+      "ray_value": 0.6376363844568846,
+      "implied_norm_lower": 5976697744481.915
+    },
+    "1526": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 7.125877929459972e-10,
+      "ray_value": 4.00115130821033,
+      "implied_norm_lower": 5614959093.908523
+    },
+    "1527": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 3.3293438761256343e-11,
+      "ray_value": 4.815995661898469,
+      "implied_norm_lower": 144652995938.13226
+    },
+    "1528": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 2.2373215794173304e-12,
+      "ray_value": 10.14481098649641,
+      "implied_norm_lower": 4534355311201.37
+    },
+    "1532": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 9.302400088496147e-16,
+      "ray_value": 174.90135581002778,
+      "implied_norm_lower": 1.8801745156749418e+17
+    },
+    "1535": {
+      "status": "numerical_infeasibility",
+      "ray_residual": 1.17670605870512e-16,
+      "ray_value": 4176.264365512318,
+      "implied_norm_lower": 3.549114355804368e+19
+    },
+    "1536": {
+      "status": "full_rank_infeasible"
+    },
+    "1600": {
+      "status": "full_rank_infeasible"
+    }
+  },
+  "choices": {
+    "0": {
+      "lower": 0.6901693689060174,
+      "upper": 0.69016947340003,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 0.0,
+      "source": "edab5ec025265142307214b7fc3a9c4d9103d1b4142574a8f66f455925893260"
+    },
+    "576": {
+      "lower": 1.0148550775066953,
+      "upper": 1.0148795577210417,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 1.820775032043457,
+      "source": "39ff351ca264ae3d906478462f1fc7a5d7c6b5aa1b976cb73f828aee77c01d81"
+    },
+    "1280": {
+      "lower": 1.247362576342265,
+      "upper": 1.247405747502309,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 2.506657600402832,
+      "source": "fc8098a9a432060e47619c8aa78b0393e0c9c9352cf1b82d85fab3ac6d5d5242"
+    },
+    "1524": {
+      "lower": 1.2973196173085626,
+      "upper": 1.2973721143537669,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 2.5696334838867188,
+      "source": "6ee085ae011a9bcaa89f0841f9345bc3693ffc9a6b629490a8b1c39ad25e93b5"
+    },
+    "1525": {
+      "lower": 1.2973196172682246,
+      "upper": 1.2973722217200114,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 2.569634437561035,
+      "source": "eb048b9ee2e52eb2f8c714033bddc01d257e311c592513a894208ff856385948"
+    },
+    "1536": {
+      "lower": 1.2973196172766404,
+      "upper": 1.2973719167396278,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 2.5696306228637695,
+      "source": "8a5ff303563b38ab2629edce3bc475ceb22673a7b295e82bb9fa9e24d9c7d4d5"
+    },
+    "1600": {
+      "lower": 1.2978021985073267,
+      "upper": 1.2978553329863596,
+      "retained": 165,
+      "changed": 0,
+      "max_tool_score_change": 2.572646141052246,
+      "source": "91779ea5357538b88bd71356d7dc2b1ca9ba4d1e7c50aa5c38ba26b87692fea9"
+    }
+  }
+}

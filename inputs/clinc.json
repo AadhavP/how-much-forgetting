@@ -1,0 +1,10 @@
+{
+  "domains.json": {
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/master/data/domains.json",
+    "sha256": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"
+  },
+  "data_full.json": {
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/master/data/data_full.json",
+    "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+  }
+}

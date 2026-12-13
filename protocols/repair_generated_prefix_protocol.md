@@ -1,0 +1,7 @@
+# Does the old model supply its own rehearsal data?
+
+The SmolLM prompt-only result was known at design time. This is an exploratory extension on SmolLM. Qwen model fitting has started but held scores have not been examined. Preserve the original runs.
+
+For each pretrained family and incumbent, query the incumbent on its 64 buffer prompts, with the existing final MLP edit installed, using full-vocabulary greedy decoding. Save the last MLP inputs up to and including the position generating the first closing parenthesis or end token. Cap each call at ten tokens. Use all generated prefixes, including wrong or incomplete outputs. Neither the reference output nor its length may be used to select prefixes. The buffer is balanced by intent, as in the original design.
+
+Run the same 1% projected ridge repair using these inputs and the original new-task training constraints. Compare with a matched unconstrained repair, labeled reference-prefix repair, the original first-position repair and joint labeled replay. Record old successes retained, total old and new correct, and the difference from the specialist by release. Use all twenty release comparisons per family and identify model-specific failures. Changes of reference behavior on unseen requests are allowed by the objective and must be reported. The primary question is whether generated prefixes recover more complete calls than prompts alone and how much new accuracy the extra recovery costs.
